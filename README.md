@@ -1,3 +1,27 @@
+## **Website & Autofill Extension** (Monthly Sponsor)
+
+[![Apply to jobs in seconds with Zapply.](https://github.com/user-attachments/assets/0f3d959b-e477-4756-9070-8de173681653)](https://app.zapply.jobs/onboarding/?ref=github-cta-javabuddy)
+
+Explore Zapply’s website and check out:
+
+- Our Chrome extension, which autofills job applications in seconds.
+- A dedicated job board featuring the latest openings across various roles.
+- User accounts with multiple profiles for different resume types and roles.
+- Job application tracking with streaks and commitment awards.
+
+Experience an advanced career journey with us! 🚀
+
+<p align="center">
+  <a href="https://app.zapply.jobs/onboarding/?ref=github-cta-javabuddy">
+    <img src="https://github.com/user-attachments/assets/94dc2c6c-46ed-4f11-b412-762123c98316" alt="Visit Zapply" width="700">
+  </a>
+</p>
+
+<p align="right"><sub>Sponsored by Zapply</sub></p>
+
+=============================================================================================================
+
+
 # 100+ Best System Design Resources for Interview and Learning 
 Hello guys, if you are preparing for Software Engineer Interviews, or Software developer interview then you may know that how difficult it is to prepare for System Design interviews given its open ended nature and vastness but at the same time you cannot ignore it. 
 
