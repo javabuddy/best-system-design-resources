@@ -199,6 +199,7 @@ Now the holy grail of System design interviews, here are the most popular System
 - [Horizontal vs Vertical Scaling](https://dev.to/somadevtoo/horizontal-scaling-vs-vertical-scaling-in-system-design-3n09)
 - [Forward proxy vs reverse proxy](https://dev.to/somadevtoo/difference-between-forward-proxy-and-reverse-proxy-in-system-design-54g5).
 - [9 Caching Strategies for System Design Inerviews](https://dev.to/somadevtoo/9-caching-strategies-for-system-design-interviews-369g)
+- [What if a video export times out?](https://hiredin60.com/lessons/072/?utm_source=github&utm_medium=referral&utm_campaign=system-design-retries#render-retry-practice) - Decide what a retry should return and what happens if a worker crashes after saving the result.
 
 ## Best System Design Case Studies
 - [Hello, World!](https://hw.glich.co/)
