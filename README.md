@@ -110,6 +110,7 @@ These are the online platforms and websites where you can not only learn SYstem 
 - [InterviewKickStart](https://upwardandonwardinc.sjv.io/RG2Aka) - mock interviews by ex FAANG engineers, 
 - [InterviewLegend](https://interviewlegend.com) - system design interviews broken down company by company, from first-hand reports
 - [Systemlands](https://systemlands.quest/) - An Immersive way to learn system design 
+- [Arki](https://learnarki.com/) - short system design lessons you play like a game, free on the web
 
 ## System Design Basics
 These are essential System Design concepts every programmer or softeware developer should know. It contains software architecture component, how to use them, when to use, tradeoffs and techniques commonly used to improve scalability, fault-tolearance, security and performance of real world production system
